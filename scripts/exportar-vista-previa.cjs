@@ -1,9 +1,8 @@
-const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
+const { readFileSync, writeFileSync } = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
-const output = path.join(root, 'vista-previa');
 const input = readFileSync(path.join(dist, 'index.html'), 'utf8');
 let scripts = 0;
 let styles = 0;
@@ -23,7 +22,6 @@ if (scripts !== 1 || styles !== 1) {
   throw new Error('La vista previa requiere un archivo JavaScript y una hoja de estilos del build.');
 }
 
-mkdirSync(output, { recursive: true });
-const target = path.join(output, 'Panel-SGSI-EsSalud-2026.html');
+const target = path.join(root, 'index.html');
 writeFileSync(target, html, 'utf8');
 console.log('Vista previa interactiva generada en ' + path.relative(root, target));

@@ -18,13 +18,13 @@ npm run build
 npm run preview
 ```
 
-El build estático queda en `dist/`. Las rutas usan el fragmento de URL y los recursos usan rutas relativas, por lo que el build puede servirse desde una subruta de GitHub Pages.
+El build estático queda en `dist/`. El sitio usa rutas relativas para servirse desde una subruta. GitHub Pages publica la raíz de `main`; su entrada es el HTML autónomo `index.html`.
 
 ## Vista previa para compartir
 
-Desde GitHub, abre [la vista previa interactiva](vista-previa/Panel-SGSI-EsSalud-2026.html), pulsa **Download raw file** y abre el HTML descargado en tu navegador. Incluye el dashboard completo y funciona sin servidor.
+Desde GitHub, abre [la vista previa interactiva](index.html), pulsa **Download raw file** y abre el HTML descargado en tu navegador. Incluye el dashboard completo y funciona sin servidor.
 
-Para regenerar el archivo al cambiar el código o los datos, ejecuta `npm run build` y después `node scripts/exportar-vista-previa.cjs`.
+La entrada de desarrollo es `src/index.html`. Cuando cambies el código o los datos, ejecuta `npm run build` y después `node scripts/exportar-vista-previa.cjs` para actualizar el HTML de la raíz.
 
 ## Datos y trazabilidad
 
