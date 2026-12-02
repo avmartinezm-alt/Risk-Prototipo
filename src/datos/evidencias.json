@@ -1,0 +1,668 @@
+[
+  {
+    "id": "EV-5.1",
+    "control": "5.1",
+    "title": "Políticas de seguridad de la información",
+    "owner": "Alta Dirección / CISO",
+    "status": "Planificado",
+    "metric": "% de políticas de seguridad aprobadas, publicadas y difundidas (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6"
+    ],
+    "page": 117
+  },
+  {
+    "id": "EV-5.2",
+    "control": "5.2",
+    "title": "Roles y responsabilidades de seguridad de la información",
+    "owner": "Gerencia General / CISO",
+    "status": "Planificado",
+    "metric": "% de roles clave en seguridad definidos y formalizados con responsable asignado (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6"
+    ],
+    "page": 118
+  },
+  {
+    "id": "EV-5.5",
+    "control": "5.5",
+    "title": "Contacto con autoridades",
+    "owner": "Oficial de Seguridad de la Información (CISO)",
+    "status": "Planificado",
+    "metric": "Directorio de enlaces con autoridades actualizado semestralmente (Meta: 100%)",
+    "risks": [
+      "R-2",
+      "R-3"
+    ],
+    "page": 118
+  },
+  {
+    "id": "EV-5.9",
+    "control": "5.9",
+    "title": "Inventario de información y otros activos asociados",
+    "owner": "Propietarios de los activos / CISO",
+    "status": "Planificado",
+    "metric": "% de activos de información del SGSI registrados con propietario asignado (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-3"
+    ],
+    "page": 119
+  },
+  {
+    "id": "EV-5.12",
+    "control": "5.12",
+    "title": "Clasificación de la información",
+    "owner": "Propietarios de los activos / CISO",
+    "status": "Planificado",
+    "metric": "% de bases de datos y archivos del padrón clasificados conforme a política (Meta: 100%)",
+    "risks": [
+      "R-3"
+    ],
+    "page": 119
+  },
+  {
+    "id": "EV-5.15",
+    "control": "5.15",
+    "title": "Control de acceso",
+    "owner": "Administración de usuarios TI / Propietario del proceso",
+    "status": "Planificado",
+    "metric": "% de cuentas de usuario revisadas e integradas al esquema RBAC (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 120
+  },
+  {
+    "id": "EV-5.16",
+    "control": "5.16",
+    "title": "Gestión de identidad",
+    "owner": "Administración de usuarios TI",
+    "status": "Planificado",
+    "metric": "Tiempo promedio de deshabilitación de cuentas tras desvinculación (< 24 horas)",
+    "risks": [
+      "R-4"
+    ],
+    "page": 120
+  },
+  {
+    "id": "EV-5.17",
+    "control": "5.17",
+    "title": "Información de autenticación",
+    "owner": "Administración de usuarios TI",
+    "status": "Planificado",
+    "metric": "% de sistemas que fuerzan la complejidad y renovación periódica de clave (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 121
+  },
+  {
+    "id": "EV-5.18",
+    "control": "5.18",
+    "title": "Derechos de acceso",
+    "owner": "Gerente de Central de Aseguramiento / CISO",
+    "status": "Planificado",
+    "metric": "% de cuentas críticas recertificadas trimestralmente (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 121
+  },
+  {
+    "id": "EV-5.19",
+    "control": "5.19",
+    "title": "Seguridad de la información en las relaciones con proveedores",
+    "owner": "Gestor de Contratos / OCTIC",
+    "status": "Planificado",
+    "metric": "% de proveedores críticos con evaluación de riesgo de seguridad aprobada (Meta: 100%)",
+    "risks": [
+      "R-2",
+      "R-5"
+    ],
+    "page": 122
+  },
+  {
+    "id": "EV-5.20",
+    "control": "5.20",
+    "title": "Abordaje de la seguridad de la información en acuerdos con proveedores",
+    "owner": "Gestor de Contratos / Asesoría Jurídica",
+    "status": "Planificado",
+    "metric": "% de contratos tecnológicos con anexos de confidencialidad y SLA de seguridad (Meta: 100%)",
+    "risks": [
+      "R-2",
+      "R-5"
+    ],
+    "page": 122
+  },
+  {
+    "id": "EV-5.21",
+    "control": "5.21",
+    "title": "Gestión de la seguridad de la información en la cadena de suministro de TIC",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de adquisiciones de hardware/software verificados en origen (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2"
+    ],
+    "page": 123
+  },
+  {
+    "id": "EV-5.22",
+    "control": "5.22",
+    "title": "Monitoreo, revisión y gestión del cambio en servicios de proveedores",
+    "owner": "División de Redes y Comunicaciones / Gestor de Contratos",
+    "status": "Planificado",
+    "metric": "% de cumplimiento de SLA en enlaces de telecomunicación (Meta: ≥ 99.5%)",
+    "risks": [
+      "R-5"
+    ],
+    "page": 123
+  },
+  {
+    "id": "EV-5.24",
+    "control": "5.24",
+    "title": "Planificación y preparación de la gestión de incidentes de seguridad",
+    "owner": "Oficial de Seguridad de la Información (CISO)",
+    "status": "Planificado",
+    "metric": "Plan de respuesta a incidentes probado al menos 1 vez al año (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6"
+    ],
+    "page": 124
+  },
+  {
+    "id": "EV-5.26",
+    "control": "5.26",
+    "title": "Respuesta a incidentes de seguridad de la información",
+    "owner": "CISO / Equipo de Respuesta a Incidentes (CSIRT-EsSalud)",
+    "status": "Planificado",
+    "metric": "Tiempo medio de resolución de incidentes críticos (< 2 horas)",
+    "risks": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6"
+    ],
+    "page": 124
+  },
+  {
+    "id": "EV-5.29",
+    "control": "5.29",
+    "title": "Seguridad de la información durante una interrupción",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de controles de seguridad operativos durante la activación del DRP (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-5"
+    ],
+    "page": 125
+  },
+  {
+    "id": "EV-5.30",
+    "control": "5.30",
+    "title": "Preparación de las TIC para la continuidad del negocio",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "Pruebas de conmutación DRP realizadas exitosamente (RTO ≤ 4 hrs, RPO ≤ 1 hr)",
+    "risks": [
+      "R-1",
+      "R-5"
+    ],
+    "page": 125
+  },
+  {
+    "id": "EV-5.31",
+    "control": "5.31",
+    "title": "Identificación de requisitos legales, reglamentarios y contractuales",
+    "owner": "Oficina de Asesoría Jurídica / CISO",
+    "status": "Planificado",
+    "metric": "% de normativas aplicables integradas en la matriz legal del SGSI (Meta: 100%)",
+    "risks": [
+      "R-3"
+    ],
+    "page": 126
+  },
+  {
+    "id": "EV-5.33",
+    "control": "5.33",
+    "title": "Protección de registros",
+    "owner": "División de Infraestructura Tecnológica / CISO",
+    "status": "Planificado",
+    "metric": "% de registros de auditoría y transacciones protegidos con control de inalterabilidad (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-3"
+    ],
+    "page": 126
+  },
+  {
+    "id": "EV-5.34",
+    "control": "5.34",
+    "title": "Privacidad y protección de información de identificación personal (PII)",
+    "owner": "Oficial de Datos Personales / CISO",
+    "status": "Planificado",
+    "metric": "Registro oficial de bancos de datos personales ante la ANPD actualizado (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 127
+  },
+  {
+    "id": "EV-6.3",
+    "control": "6.3",
+    "title": "Concientización, educación y capacitación en seguridad de la información",
+    "owner": "Gerencia Central de Gestión de las Personas / CISO",
+    "status": "Planificado",
+    "metric": "% de personal administrativo capacitado y evaluado en ciberseguridad (Meta: ≥ 90%)",
+    "risks": [
+      "R-4"
+    ],
+    "page": 127
+  },
+  {
+    "id": "EV-6.7",
+    "control": "6.7",
+    "title": "Trabajo remoto",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de conexiones remotas realizadas exclusivamente vía VPN corporativa autorizada (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 128
+  },
+  {
+    "id": "EV-6.8",
+    "control": "6.8",
+    "title": "Reporte de eventos de seguridad de la información",
+    "owner": "CISO / Mesa de Ayuda TI",
+    "status": "Planificado",
+    "metric": "% de eventos de seguridad reportados en el canal oficial dentro de los primeros 15 minutos (Meta: ≥ 95%)",
+    "risks": [
+      "R-1",
+      "R-2",
+      "R-3",
+      "R-4",
+      "R-5",
+      "R-6"
+    ],
+    "page": 128
+  },
+  {
+    "id": "EV-7.2",
+    "control": "7.2",
+    "title": "Controles de entrada física",
+    "owner": "Oficina de Seguridad e Intendencia / OCTIC",
+    "status": "Planificado",
+    "metric": "% de accesos al Data Center registrados e identificados biométricamente (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-3"
+    ],
+    "page": 128
+  },
+  {
+    "id": "EV-7.4",
+    "control": "7.4",
+    "title": "Monitoreo de la seguridad física",
+    "owner": "Oficina de Seguridad e Intendencia",
+    "status": "Planificado",
+    "metric": "% de cobertura de videovigilancia CCTV en perímetro de salas técnicas (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-3"
+    ],
+    "page": 129
+  },
+  {
+    "id": "EV-7.5",
+    "control": "7.5",
+    "title": "Protección contra amenazas físicas y ambientales",
+    "owner": "División de Infraestructura Tecnológica / Mantenimiento",
+    "status": "Planificado",
+    "metric": "Mantenimientos preventivos anuales de sistemas de extinción de incendios (Meta: 100%)",
+    "risks": [
+      "R-1"
+    ],
+    "page": 129
+  },
+  {
+    "id": "EV-7.6",
+    "control": "7.6",
+    "title": "Trabajo en áreas seguras",
+    "owner": "OCTIC / Oficina de Seguridad e Intendencia",
+    "status": "Planificado",
+    "metric": "N.º de inspecciones de seguridad en áreas críticas por año (Meta: 4 inspecciones)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 130
+  },
+  {
+    "id": "EV-7.8",
+    "control": "7.8",
+    "title": "Emplazamiento y protección de equipos",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de racks de servidores de BD con cerradura electromagnética activa (Meta: 100%)",
+    "risks": [
+      "R-1"
+    ],
+    "page": 130
+  },
+  {
+    "id": "EV-7.9",
+    "control": "7.9",
+    "title": "Seguridad de los activos fuera de las instalaciones",
+    "owner": "División de Infraestructura Tecnológica / CISO",
+    "status": "Planificado",
+    "metric": "% de laptops institucionales con cifrado de disco BitLocker activo (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 131
+  },
+  {
+    "id": "EV-7.10",
+    "control": "7.10",
+    "title": "Medios de almacenamiento",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de terminales administrativas con puertos USB bloqueados por directiva (Meta: 100%)",
+    "risks": [
+      "R-3"
+    ],
+    "page": 131
+  },
+  {
+    "id": "EV-7.11",
+    "control": "7.11",
+    "title": "Suministros de suministro",
+    "owner": "División de Infraestructura Tecnológica / Mantenimiento",
+    "status": "Planificado",
+    "metric": "Pruebas mensuales de conmutación de grupo electrógeno y UPS (Meta: 100% de éxito)",
+    "risks": [
+      "R-1"
+    ],
+    "page": 132
+  },
+  {
+    "id": "EV-7.13",
+    "control": "7.13",
+    "title": "Mantenimiento de equipos",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de cumplimiento del plan de mantenimiento preventivo de hardware (Meta: 100%)",
+    "risks": [
+      "R-1"
+    ],
+    "page": 132
+  },
+  {
+    "id": "EV-8.2",
+    "control": "8.2",
+    "title": "Derechos de acceso privilegiado",
+    "owner": "Administración de Usuarios TI / CISO",
+    "status": "Planificado",
+    "metric": "N.º de cuentas administradoras nominativas vs de genéricas (0 cuentas genéricas)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 133
+  },
+  {
+    "id": "EV-8.3",
+    "control": "8.3",
+    "title": "Restricción de acceso a la información",
+    "owner": "DBA / Administración de usuarios TI",
+    "status": "Planificado",
+    "metric": "% de consultas que aplican enmascaramiento dinámico de datos de asegurados (Meta: 100%)",
+    "risks": [
+      "R-3"
+    ],
+    "page": 133
+  },
+  {
+    "id": "EV-8.5",
+    "control": "8.5",
+    "title": "Autenticación segura",
+    "owner": "Administración de Usuarios TI / Propietario del Proceso",
+    "status": "Planificado",
+    "metric": "% de usuarios administrativos con MFA activo para el padrón (Meta: 100%)",
+    "risks": [
+      "R-4"
+    ],
+    "page": 134
+  },
+  {
+    "id": "EV-8.7",
+    "control": "8.7",
+    "title": "Protección contra código malicioso",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de servidores y endpoints con solución EDR actualizada (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2"
+    ],
+    "page": 134
+  },
+  {
+    "id": "EV-8.8",
+    "control": "8.8",
+    "title": "Gestión de vulnerabilidades técnicas",
+    "owner": "División de Desarrollo de Software / OCTIC",
+    "status": "Planificado",
+    "metric": "% de vulnerabilidades críticas remediadas en menos de 15 días (Meta: 100%)",
+    "risks": [
+      "R-2"
+    ],
+    "page": 135
+  },
+  {
+    "id": "EV-8.13",
+    "control": "8.13",
+    "title": "Respaldos de información",
+    "owner": "DBA / División de Infraestructura Tecnológica",
+    "status": "Planificado",
+    "metric": "% de respaldos ejecutados exitosamente conforme a calendario (Meta: 100%)",
+    "risks": [
+      "R-1"
+    ],
+    "page": 135
+  },
+  {
+    "id": "EV-8.14",
+    "control": "8.14",
+    "title": "Redundancia de las instalaciones de procesamiento de información",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de tiempo en clúster activo-activo sin pérdida de servicio (Meta: ≥ 99.9%)",
+    "risks": [
+      "R-1",
+      "R-5"
+    ],
+    "page": 136
+  },
+  {
+    "id": "EV-8.15",
+    "control": "8.15",
+    "title": "Registro de eventos (logging)",
+    "owner": "CISO / Administración de infraestructura",
+    "status": "Planificado",
+    "metric": "% de servidores del padrón con logs centralizados en SIEM (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 136
+  },
+  {
+    "id": "EV-8.16",
+    "control": "8.16",
+    "title": "Actividades de monitoreo",
+    "owner": "SOC / División de Infraestructura Tecnológica",
+    "status": "Planificado",
+    "metric": "Tiempo medio de alerta ante comportamientos anómalos (< 10 minutos)",
+    "risks": [
+      "R-1",
+      "R-2"
+    ],
+    "page": 137
+  },
+  {
+    "id": "EV-8.17",
+    "control": "8.17",
+    "title": "Sincronización del reloj",
+    "owner": "División de Infraestructura Tecnológica (OCTIC)",
+    "status": "Planificado",
+    "metric": "Desviación máxima de reloj en servidores vs. NTP oficial (< 1 segundo)",
+    "risks": [
+      "R-3",
+      "R-4"
+    ],
+    "page": 137
+  },
+  {
+    "id": "EV-8.20",
+    "control": "8.20",
+    "title": "Seguridad en las redes",
+    "owner": "División de Redes y Comunicaciones (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de firewalls perimetrales e internos con reglas auditadas semestralmente (Meta: 100%)",
+    "risks": [
+      "R-6"
+    ],
+    "page": 138
+  },
+  {
+    "id": "EV-8.21",
+    "control": "8.21",
+    "title": "Seguridad de los servicios de red",
+    "owner": "División de Redes y Comunicaciones (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de enlaces WAN con cifrado de capa de red IPSec/VPN activo (Meta: 100%)",
+    "risks": [
+      "R-5",
+      "R-6"
+    ],
+    "page": 138
+  },
+  {
+    "id": "EV-8.22",
+    "control": "8.22",
+    "title": "Segregación de redes",
+    "owner": "División de Redes y Comunicaciones (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de zonas de red (DMZ, DB, Gestión) segregadas mediante VLANs aisladas (Meta: 100%)",
+    "risks": [
+      "R-2",
+      "R-6"
+    ],
+    "page": 139
+  },
+  {
+    "id": "EV-8.24",
+    "control": "8.24",
+    "title": "Uso de criptografía",
+    "owner": "DBA / División de Redes / CISO",
+    "status": "Planificado",
+    "metric": "% de tablas con datos sensibles cifradas mediante TDE/AES-256 (Meta: 100%)",
+    "risks": [
+      "R-3",
+      "R-6"
+    ],
+    "page": 139
+  },
+  {
+    "id": "EV-8.25",
+    "control": "8.25",
+    "title": "Ciclo de vida de desarrollo seguro",
+    "owner": "Jefe de la División de Desarrollo de Software (OCTIC)",
+    "status": "Planificado",
+    "metric": "% de proyectos de software con análisis estático SAST en el pipeline DevSecOps (Meta: 100%)",
+    "risks": [
+      "R-2"
+    ],
+    "page": 140
+  },
+  {
+    "id": "EV-8.26",
+    "control": "8.26",
+    "title": "Requisitos de seguridad de las aplicaciones",
+    "owner": "División de Desarrollo de Software / CISO",
+    "status": "Planificado",
+    "metric": "% de requerimientos de software que incluyen especificación de ciberseguridad (Meta: 100%)",
+    "risks": [
+      "R-2",
+      "R-3"
+    ],
+    "page": 140
+  },
+  {
+    "id": "EV-8.29",
+    "control": "8.29",
+    "title": "Pruebas de seguridad en desarrollo y aceptación",
+    "owner": "División de Desarrollo de Software / CISO",
+    "status": "Planificado",
+    "metric": "Actas de pruebas de ethical hacking/DAST previas a cada pase a producción (Meta: 100%)",
+    "risks": [
+      "R-2"
+    ],
+    "page": 141
+  },
+  {
+    "id": "EV-8.31",
+    "control": "8.31",
+    "title": "Separación de entornos de desarrollo, prueba y producción",
+    "owner": "División de Desarrollo / Infraestructura Tecnológica",
+    "status": "Planificado",
+    "metric": "% de servidores de producción aislados de entornos de desarrollo (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-3"
+    ],
+    "page": 141
+  },
+  {
+    "id": "EV-8.32",
+    "control": "8.32",
+    "title": "Gestión de cambios",
+    "owner": "Comité de Gestión de Cambios (CAB) / OCTIC",
+    "status": "Planificado",
+    "metric": "% de pases a producción en el padrón aprobados previamente por el CAB (Meta: 100%)",
+    "risks": [
+      "R-1",
+      "R-2"
+    ],
+    "page": 142
+  }
+]

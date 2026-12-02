@@ -1,55 +1,36 @@
-# Dashboard SGSI — proyecto académico
+# Panel SGSI · EsSalud 2026
 
-Dashboard estático para resumir riesgos, tratamiento, controles, objetivos y
-pendientes del SGSI del proceso de registro de asegurados y empleadores.
-Es un proyecto académico, no un sistema oficial de EsSalud.
+Dashboard académico para presentar el Sistema de Gestión de Seguridad de la Información del registro de asegurados y empleadores de EsSalud. La exposición abre con R-1, R-2 y R-3. El registro y el plan de tratamiento incluyen los seis riesgos del informe.
 
-## Abrir
+## Abrir en local
 
-Abre `index.html` con doble clic. También puede publicarse como sitio estático en
-GitHub Pages. No requiere servidor local, instalación de dependencias ni proceso
-de compilación.
-
-Chart.js se obtiene desde jsDelivr para dibujar los gráficos. La primera carga de
-los gráficos requiere conexión a Internet; el resto de la página informa si la
-biblioteca no está disponible.
-
-## Datos y estado de esta entrega
-
-`riesgos.csv` es la fuente editable y usa filas tipadas por la columna `tipo`.
-El contrato de columnas y tipos está descrito en
-[`specs/001-sgsi-dashboard/contracts/csv-to-datos.md`](specs/001-sgsi-dashboard/contracts/csv-to-datos.md).
-El informe con los valores oficiales no estaba disponible al preparar esta
-entrega. Por ello, `riesgos.csv` solo contiene su encabezado y `datos.js` señala
-que no hay datos cargados; el dashboard muestra un aviso y no presenta métricas
-inventadas. Esta entrega no está lista para aceptar cifras contra el informe.
-
-No agregues cifras, responsables, mediciones, estados, fuentes ni fechas
-supuestos. Completa el CSV transcribiendo el informe y deja los campos opcionales
-vacíos cuando el dato no conste.
-
-## Regenerar `datos.js`
-
-Con Node.js instalado, desde la raíz del proyecto ejecuta:
+Requiere Node.js 20.19+ o 22.12+.
 
 ```powershell
-node .\scripts\csv-a-js.js
+npm ci
+npm run dev
 ```
 
-El generador valida filas, tipos, referencias y los seis riesgos antes de escribir
-`datos.js`. Si los datos no son válidos, explica el error y conserva el archivo
-anterior. `datos.js` también puede editarse manualmente siguiendo el contrato
-CSV→datos.
+Abre la URL que muestra Vite. El botón **Presentar** activa el recorrido por las seis vistas principales. Usa las flechas izquierda y derecha para avanzar o retroceder y **Esc** para salir.
 
-Al publicar en GitHub Pages, recuerda que el contenido es público. No publiques
-información personal ni confidencial.
+```powershell
+npm run build
+npm run preview
+```
 
-## Funcionalidad
+El build estático queda en `dist/`. Las rutas usan el fragmento de URL y los recursos usan rutas relativas, por lo que el build puede servirse desde una subruta de GitHub Pages.
 
-El dashboard distingue DIAGNÓSTICO y POST-IMPLEMENTACIÓN; el simulador trabaja
-solo en memoria y no altera los datos oficiales. El modo presentación permite
-navegar con las flechas y salir con Esc. La hoja de estilos incluye adaptación
-móvil y reglas de impresión.
+## Vista previa para compartir
 
-Los valores reales, citas y referencias deben incorporarse desde el informe antes
-de considerar cumplidos los criterios numéricos de la especificación.
+Desde GitHub, abre [la vista previa interactiva](vista-previa/Panel-SGSI-EsSalud-2026.html), pulsa **Download raw file** y abre el HTML descargado en tu navegador. Incluye el dashboard completo y funciona sin servidor.
+
+Para regenerar el archivo al cambiar el código o los datos, ejecuta `npm run build` y después `node scripts/exportar-vista-previa.cjs`.
+
+## Datos y trazabilidad
+
+- `src/model.js` contiene la matriz, el plan de tratamiento, el programa anual, los indicadores y los criterios de evaluación. Riesgos y acciones proceden de las secciones 5.1.2–5.2.5. El calendario de auditoría procede de la lámina 11 de Canva.
+- `src/datos/soa.json` transcribe la aplicabilidad y el estado de los 93 controles del Anexo A. La distribución verificada en el informe y el Canva es 51 aplicables y 42 no aplicables.
+- `src/datos/evidencias.json` enlaza las 51 fichas del Anexo H a sus controles y consigna la página del PDF. El estado del control pertenece a la SoA y el estado de la ficha pertenece al Anexo H.
+- Las fichas EV-8.31 y EV-8.32 incluyen los ejemplos simulados de las páginas 143–147. La auditoría muestra un programa y un formato pendiente. El residual es una proyección del tratamiento.
+
+Los PDF fuente permanecen fuera del repositorio. Las referencias dentro de cada vista indican la sección, el anexo o la lámina consultada.
